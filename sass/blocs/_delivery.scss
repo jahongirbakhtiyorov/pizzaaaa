@@ -1,0 +1,105 @@
+.delivery {
+    background-image: url(../images/pizza-bkg.png), url(../images/pizza-bkg.png), url(../images/pizza-bkg.png), url(../images/menu-vector.png);
+    background-position: calc(50% - 270px) calc(50% - 270px), calc(50% + 400px) calc(50% - 260px), calc(50% + 200px) calc(50% + 280px), calc(50% - 10px) calc(50% + 330px);
+    background-repeat: no-repeat;
+    background-size: 518px 230px, 473px 210px, 518px 230px, 190px 67px;
+}
+
+.delivery__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0;
+    padding: 50px 0 0 0;
+}
+
+.pizza__img {
+    width: 600px;
+    height: 700px;
+}
+
+.delivery__inner__left {
+    max-width: 538px;
+    width: 100%;
+}
+
+.delivery__inner__left__title {
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 69.17px;
+    leading-trim: 10.00000000000001%;
+    color: #FFFFFF;
+    margin: 0 0 30px 0;
+
+}
+
+.delivery__inner__left__text {
+    font-weight: 400;
+    font-size: 19.56px;
+    line-height: 151%;
+    color: #a3a3a3;
+    margin: 0 0 23px 0;
+
+}
+
+.text__s {
+    font-weight: 400;
+    font-size: 19.56px;
+    line-height: 151%;
+    color: #FFFFFF;
+}
+
+.delivery__inner__left__text__2 {
+    font-weight: 400;
+    font-size: 19.56px;
+    line-height: 136%;
+    color: #A3A3A3;
+    margin: 0 0 12px 0;
+}
+
+.delivery__inner__left__img {
+    margin: 0;
+    width: 272px;
+    height: 232px;
+    padding: 0;
+}
+
+.link {
+    display: flex;
+    gap: 10px;
+}
+
+.link__a {
+    font-weight: 500;
+    font-size: 22.44px;
+    line-height: 124%;
+    color: #FFFFFF;
+    margin: 0;
+    padding: 17px 72px;
+    text-decoration: none;
+    background-color: #FE9C1C;
+    transition: 0.3s ease-in-out;
+    border-radius: 100px;
+
+    &:hover {
+        background-color: #FF6432;
+    }
+}
+
+.link__2 {
+    font-weight: 500;
+    font-size: 22.44px;
+    line-height: 124%;
+    color: #FFA228;
+    margin: 0;
+    border: 1px solid #FE9C1C;
+    padding: 17px 72px;
+    text-decoration: none;
+    background-color: #210A01;
+    transition: 0.5s ease-in-out;
+    border-radius: 100px;
+
+    &:hover {
+        background-color: #392e29
+    }
+}
